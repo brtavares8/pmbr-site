@@ -1,0 +1,96 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║                                                                           ║
+║            🎉 SEU SITE ESTÁ 100% PRONTO PARA DEPLOY! 🎉                 ║
+║                                                                           ║
+║                    SIGA ESTAS 3 INSTRUÇÕES SIMPLES                       ║
+║                                                                           ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+PASSO 1: INSTALAR GITHUB CLI (1 minuto)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Se já tem GitHub CLI instalado, pule para PASSO 2
+
+1. Abra: https://cli.github.com
+2. Clique "Download" e instale
+3. Reinicie o terminal/PowerShell
+4. Pronto! ✅
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PASSO 2: EXECUTAR O SCRIPT DE DEPLOY (5 minutos)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+OPÇÃO A - PowerShell (Windows):
+────────────────────────────────
+1. Abra PowerShell
+2. Execute:
+   cd "C:\Users\brtav\OneDrive\Pictures\Nova pasta\pmbr-site"
+   .\deploy.ps1
+
+3. Siga as instruções que aparecem no ecrã
+4. Pronto! ✅
+
+OPÇÃO B - Git Bash (Windows):
+──────────────────────────────
+1. Abra Git Bash
+2. Execute:
+   cd "C:\Users\brtav\OneDrive\Pictures\Nova pasta\pmbr-site"
+   bash deploy.sh
+
+3. Siga as instruções que aparecem no ecrã
+4. Pronto! ✅
+
+OPÇÃO C - Terminal (Mac/Linux):
+────────────────────────────────
+1. Abra Terminal
+2. Execute:
+   cd "path/to/pmbr-site"
+   bash deploy.sh
+
+3. Siga as instruções que aparecem no ecrã
+4. Pronto! ✅
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+PASSO 3: COMPLETAR DEPLOY EM VERCEL (1 minuto)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+O script vai abrir Vercel automaticamente. Quando abrir:
+
+1. Clique "Continue with GitHub"
+2. Procure por "pmbr-site" na lista
+3. Clique "Import"
+4. Clique "Deploy"
+5. Aguarde ~1-2 minutos
+
+✅ SEU SITE ESTÁ ONLINE!
+
+Vercel vai dar uma URL tipo: pmbr-site.vercel.app
+Copie esta URL e envie ao cliente!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ DÚVIDAS?
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+"O script pede para fazer login no GitHub"
+→ É normal! Clique no link que aparece, autorize no navegador e continue
+
+"Vercel não encontra o repositório"
+→ Aguarde 1-2 minutos após fazer push. GitHub precisa de tempo para atualizar
+
+"Erro ao executar o script"
+→ Certifique-se que:
+  - GitHub CLI está instalado (gh --version)
+  - Está na pasta correta
+  - Tem acesso à internet
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ TEMPO TOTAL: ~10 minutos
+✨ RESULTADO: Site online e pronto para o cliente
+
+🎊 BOA SORTE! 🎊
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
