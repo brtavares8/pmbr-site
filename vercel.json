@@ -1,15 +1,9 @@
 {
-  "name": "pmbr-site",
   "buildCommand": "npm run build",
   "devCommand": "npm run dev",
   "installCommand": "npm install",
   "framework": "vite",
-  "env": {
-    "VITE_FORM_ENDPOINT": {
-      "default": "https://api.web3forms.com/api/send"
-    },
-    "VITE_FORM_ACCESS_KEY": {
-      "default": "test_key"
-    }
-  }
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
 }
